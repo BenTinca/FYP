@@ -1,0 +1,180 @@
+body {
+  margin: 0;
+  background-color: rgb(247, 240, 232);
+  font-family: Arial, sans-serif;
+  padding-top: 60px;
+  /* space for fixed navbar */
+}
+
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgb(206, 205, 205);
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Logo image */
+.logo img {
+  height: 40px;
+  /*logo size*/
+  width: auto;
+  display: block;
+}
+
+
+
+.links {
+  margin-left: auto;
+  margin-right: 50px;
+}
+
+.links a {
+  color: rgb(81, 80, 80);
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+
+
+
+/* page */
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+/* big card */
+.profile-card {
+  width: min(1100px, 94vw);
+  min-height: 70vh;
+  background: #ffffff;
+  border: 1px solid #d7d7d7;
+  border-radius: 10px;
+  padding: 28px 28px 26px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* title */
+.profile-title {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* subtitle */
+.sub {
+  margin: 10px 0 26px;
+  text-align: center;
+  color: #6b7280;
+}
+
+/* form */
+.profile-form {
+  width: 100%;
+}
+
+/* grid layout */
+.profile-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 18px;
+}
+
+/* field block */
+.field {
+  width: 100%;
+}
+
+/* label */
+.label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #374151;
+}
+
+/* inputs */
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 2px solid #2e3440;
+  border-radius: 8px;
+  background: #fbf7f5;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #4c8dff;
+  background: #ffffff;
+}
+
+
+#job-seeker-fields {
+  display: contents;
+
+}
+
+
+/*button*/
+/* button */
+.btn-primary {
+  width: 200px;
+  border: none;
+  background: #72a2ed;
+  color: white;
+  padding: 14px 14px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+
+
+  margin: 24px auto 0;
+  display: inline-block;
+  justify-content: center;
+  text-decoration: none;
+  line-height: normal;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.08);
+}
+
+.btn-primary:active {
+  transform: translateY(1px);
+}
+
+.form-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+
+
+
+.profile-photo-preview {
+  margin-top: 10px;
+}
+
+.profile-preview {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #0a0a0a;
+}

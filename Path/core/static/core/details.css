@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    background-color: rgb(247, 240, 232);
+    font-family: Arial, sans-serif;
+    padding-top: 60px;
+    /* space for fixed navbar */
+}
+
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgb(206, 205, 205);
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* Logo image */
+.logo img {
+    height: 40px;
+    width: auto;
+    display: block;
+    padding-right: 60px;
+    /* pushing search bar further from the logo*/
+}
+
+
+/* Push links to the right */
+.links {
+    margin-left: auto;
+    margin-right: 50px;
+}
+
+.links a {
+    color: rgb(81, 80, 80);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+
+
+
+
+/* page layout */
+.page {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    padding: 40px 16px;
+    background: #f6efe7;
+}
+
+
+
+/*details page*/
+.detail-page {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.detail-card {
+    flex: 2;
+    background: white;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.detail-card h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.detail-card p {
+    margin: 10px 0;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.detail-container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    max-width: 1200px;
+    width: 100%;
+}
+
+.profile-card {
+    flex: 1;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.profile-card h2 {
+    margin-bottom: 15px;
+}
+
+.profile-card p {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+
+.back-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 18px;
+    background: #2c2f48;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+}
