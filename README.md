@@ -5,9 +5,8 @@ Run the server: python manage.py runserver
 Open in browser:
 http://127.0.0.1:8000/
 
-
-
 How to Use the System
+
 1. Create an Account
 Register as a new user
 Log in using your credentials
